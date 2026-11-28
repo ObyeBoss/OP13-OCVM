@@ -1,0 +1,1304 @@
+{
+  "Modes": {
+    "long_exposure_mode": {
+      "rear_main": [
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[1,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        },
+        {
+          "Tag": "com.oplus.preview.flash.mode",
+          "Key": "com.oplus.preview.flash.mode",
+          "SupportedValues": "[off,torch]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "string"
+        }
+      ],
+      "rear_wide": [
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[1,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        },
+        {
+          "Tag": "com.oplus.preview.flash.mode",
+          "Key": "com.oplus.preview.flash.mode",
+          "SupportedValues": "[off,torch]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "string"
+        }
+      ]
+    },
+    "movie_mode": {
+      "rear_tele": [
+        {
+          "Tag": "com.oplus.configure.video.stabilization",
+          "Key": "com.oplus.configure.video.stabilization",
+          "SupportedValues": "[video_stabilization]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[1,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        },
+        {
+          "Tag": "com.oplus.preview.flash.mode",
+          "Key": "com.oplus.preview.flash.mode",
+          "SupportedValues": "[off,torch]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "string"
+        }
+      ],
+      "rear_main": [
+        {
+          "Tag": "com.oplus.configure.video.stabilization",
+          "Key": "com.oplus.configure.video.stabilization",
+          "SupportedValues": "[video_stabilization]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[1,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        },
+        {
+          "Tag": "com.oplus.preview.flash.mode",
+          "Key": "com.oplus.preview.flash.mode",
+          "SupportedValues": "[off,torch]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "string"
+        }
+      ],
+      "rear_wide": [
+        {
+          "Tag": "com.oplus.configure.video.stabilization",
+          "Key": "com.oplus.configure.video.stabilization",
+          "SupportedValues": "[video_stabilization]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[1,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        },
+        {
+          "Tag": "com.oplus.preview.flash.mode",
+          "Key": "com.oplus.preview.flash.mode",
+          "SupportedValues": "[off,torch]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "string"
+        }
+      ]
+    },
+    "fastvideo_mode": {
+      "front_main": [
+        {
+          "Tag": "com.oplus.configure.video.fovc",
+          "Key": "com.oplus.configure.video.fovc",
+          "SupportedValues": "[on,off]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.configure.fastvideo.hyperLapse",
+          "Key": "com.oplus.configure.fastvideo.hyperLapse",
+          "SupportedValues": "[hyper_lapse,off]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.configure.video.fps",
+          "Key": "com.oplus.configure.video.fps",
+          "SupportedValues": "[video_30fps]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        }
+      ],
+      "rear_main": [
+        {
+          "Tag": "com.oplus.configure.video.fovc",
+          "Key": "com.oplus.configure.video.fovc",
+          "SupportedValues": "[on,off]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.configure.fastvideo.hyperLapse",
+          "Key": "com.oplus.configure.fastvideo.hyperLapse",
+          "SupportedValues": "[hyper_lapse,off]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.configure.video.fps",
+          "Key": "com.oplus.configure.video.fps",
+          "SupportedValues": "[video_30fps,video_60fps]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[2,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        }
+      ],
+      "rear_wide": [
+        {
+          "Tag": "com.oplus.configure.video.fovc",
+          "Key": "com.oplus.configure.video.fovc",
+          "SupportedValues": "[on,off]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.configure.fastvideo.hyperLapse",
+          "Key": "com.oplus.configure.fastvideo.hyperLapse",
+          "SupportedValues": "[hyper_lapse,off]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.configure.video.fps",
+          "Key": "com.oplus.configure.video.fps",
+          "SupportedValues": "[video_30fps,video_60fps]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[2,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        }
+      ],
+      "rear_sat": [
+        {
+          "Tag": "com.oplus.configure.video.fovc",
+          "Key": "com.oplus.configure.video.fovc",
+          "SupportedValues": "[on,off]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.configure.fastvideo.hyperLapse",
+          "Key": "com.oplus.configure.fastvideo.hyperLapse",
+          "SupportedValues": "[hyper_lapse,off]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.configure.video.fps",
+          "Key": "com.oplus.configure.video.fps",
+          "SupportedValues": "[video_30fps,video_60fps]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[2,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        }
+      ]
+    },
+    "high_pixel_mode": {
+      "rear_main": [
+        {
+          "Tag": "com.oplus.feature.ai.high.pixel.enable",
+          "Key": "com.oplus.feature.ai.high.pixel.enable",
+          "SupportedValues": "[on,off]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        }
+      ]
+    },
+    "slowvideo_mode": {
+      "rear_tele": [
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[2,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        },
+        {
+          "Tag": "com.oplus.configure.video.fps",
+          "Key": "com.oplus.configure.video.fps",
+          "SupportedValues": "[video_240fps,video_480fps]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.preview.flash.mode",
+          "Key": "com.oplus.preview.flash.mode",
+          "SupportedValues": "[off,torch]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "string"
+        }
+      ],
+      "rear_main": [
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[2,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        },
+        {
+          "Tag": "com.oplus.configure.video.fps",
+          "Key": "com.oplus.configure.video.fps",
+          "SupportedValues": "[video_240fps,video_480fps]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.preview.flash.mode",
+          "Key": "com.oplus.preview.flash.mode",
+          "SupportedValues": "[off,torch]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "string"
+        }
+      ],
+      "rear_wide": [
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[2,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        },
+        {
+          "Tag": "com.oplus.configure.video.fps",
+          "Key": "com.oplus.configure.video.fps",
+          "SupportedValues": "[video_240fps]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.preview.flash.mode",
+          "Key": "com.oplus.preview.flash.mode",
+          "SupportedValues": "[off,torch]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "string"
+        }
+      ]
+    },
+    "portrait_mode": {
+      "rear_sat": [
+        {
+          "Tag": "com.oplus.portrait.body.type",
+          "Key": "com.oplus.portrait.body.type",
+          "SupportedValues": "[full_body,half_body,full_body_2nd,half_body_2nd,full_body_focal_length_35,half_body_focal_length_85]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[1,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        }
+      ]
+    },
+    "super_text_mode": {
+      "rear_main": [
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[1,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        },
+        {
+          "Tag": "com.oplus.preview.flash.mode",
+          "Key": "com.oplus.preview.flash.mode",
+          "SupportedValues": "[on,off,auto,torch]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "string"
+        }
+      ],
+      "rear_wide": [
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[1,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        }
+      ]
+    },
+    "multi_camera_mode": {
+      "rear_main": [
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[1,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        },
+        {
+          "Tag": "com.oplus.preview.flash.mode",
+          "Key": "com.oplus.preview.flash.mode",
+          "SupportedValues": "[off,torch]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "string"
+        }
+      ]
+    },
+    "video_mode": {
+      "front_main": [
+        {
+          "Tag": "com.oplus.configure.video.fovc",
+          "Key": "com.oplus.configure.video.fovc",
+          "SupportedValues": "[on,off]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.configure.video.stabilization",
+          "Key": "com.oplus.configure.video.stabilization",
+          "SupportedValues": "[super_stabilization_front]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.configure.video.fps",
+          "Key": "com.oplus.configure.video.fps",
+          "SupportedValues": "[video_30fps,video_60fps]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        }
+      ],
+      "rear_tele": [
+        {
+          "Tag": "com.oplus.configure.video.dolby",
+          "Key": "com.oplus.configure.video.dolby",
+          "SupportedValues": "[on,off]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.configure.video.fovc",
+          "Key": "com.oplus.configure.video.fovc",
+          "SupportedValues": "[on,off]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.configure.video.stabilization",
+          "Key": "com.oplus.configure.video.stabilization",
+          "SupportedValues": "[super_stabilization]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string",
+          "Rules": [
+            {
+              "TriggerValue": "super_stabilization",
+              "Constraints": [
+                {
+                  "TargetFeature": "com.oplus.configure.video.fps",
+                  "AllowedValues": "[video_30fps]",
+                  "Extra": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Tag": "com.oplus.configure.video.fps",
+          "Key": "com.oplus.configure.video.fps",
+          "SupportedValues": "[video_30fps,video_60fps]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string",
+          "Rules": [
+            {
+              "TriggerValue": "video_30fps",
+              "Constraints": [
+                {
+                  "TargetFeature": "com.oplus.configure.video.stabilization",
+                  "AllowedValues": "[super_stabilization]",
+                  "Extra": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[2,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        }
+      ],
+      "rear_main": [
+        {
+          "Tag": "com.oplus.configure.video.dolby",
+          "Key": "com.oplus.configure.video.dolby",
+          "SupportedValues": "[on,off]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.configure.video.fovc",
+          "Key": "com.oplus.configure.video.fovc",
+          "SupportedValues": "[on,off]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.preview.video.beauty.thin_face",
+          "Key": "com.oplus.preview.video.beauty.thin_face",
+          "SupportedValues": "[0,1,2,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.preview.video.beauty.exfoliating",
+          "Key": "com.oplus.preview.video.beauty.exfoliating",
+          "SupportedValues": "[0,1,2,3]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.configure.video.stabilization",
+          "Key": "com.oplus.configure.video.stabilization",
+          "SupportedValues": "[super_stabilization,video_stabilization]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string",
+          "Rules": [
+            {
+              "TriggerValue": "super_stabilization",
+              "Constraints": [
+                {
+                  "TargetFeature": "com.oplus.configure.video.fps",
+                  "AllowedValues": "[video_30fps]",
+                  "Extra": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Tag": "com.oplus.configure.video.fps",
+          "Key": "com.oplus.configure.video.fps",
+          "SupportedValues": "[video_30fps,video_60fps]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string",
+          "Rules": [
+            {
+              "TriggerValue": "video_30fps",
+              "Constraints": [
+                {
+                  "TargetFeature": "com.oplus.configure.video.stabilization",
+                  "AllowedValues": "[super_stabilization]",
+                  "Extra": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[2,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        },
+        {
+          "Tag": "com.oplus.preview.flash.mode",
+          "Key": "com.oplus.preview.flash.mode",
+          "SupportedValues": "[off,torch]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "string"
+        }
+      ],
+      "rear_wide": [
+        {
+          "Tag": "com.oplus.configure.video.fovc",
+          "Key": "com.oplus.configure.video.fovc",
+          "SupportedValues": "[on,off]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.configure.video.stabilization",
+          "Key": "com.oplus.configure.video.stabilization",
+          "SupportedValues": "[super_stabilization]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string",
+          "Rules": [
+            {
+              "TriggerValue": "super_stabilization",
+              "Constraints": [
+                {
+                  "TargetFeature": "com.oplus.configure.video.fps",
+                  "AllowedValues": "[video_30fps]",
+                  "Extra": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Tag": "com.oplus.configure.video.fps",
+          "Key": "com.oplus.configure.video.fps",
+          "SupportedValues": "[video_30fps,video_60fps]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string",
+          "Rules": [
+            {
+              "TriggerValue": "video_30fps",
+              "Constraints": [
+                {
+                  "TargetFeature": "com.oplus.configure.video.stabilization",
+                  "AllowedValues": "[super_stabilization]",
+                  "Extra": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[2,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        },
+        {
+          "Tag": "com.oplus.preview.flash.mode",
+          "Key": "com.oplus.preview.flash.mode",
+          "SupportedValues": "[off,torch]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "string"
+        }
+      ],
+      "rear_sat": [
+        {
+          "Tag": "com.oplus.configure.video.fovc",
+          "Key": "com.oplus.configure.video.fovc",
+          "SupportedValues": "[on,off]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.configure.video.stabilization",
+          "Key": "com.oplus.configure.video.stabilization",
+          "SupportedValues": "[video_stabilization,super_stabilization]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.configure.video.fps",
+          "Key": "com.oplus.configure.video.fps",
+          "SupportedValues": "[video_30fps,video_60fps]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[2,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        },
+        {
+          "Tag": "com.oplus.preview.flash.mode",
+          "Key": "com.oplus.preview.flash.mode",
+          "SupportedValues": "[off,torch]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.sat.none.zoom.ratio",
+          "Key": "com.oplus.sat.none.zoom.ratio",
+          "SupportedValues": "[0.6f,1.0f,3.0f]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "float"
+        }
+      ]
+    },
+    "master_video_mode": {
+      "front_main": [
+        {
+          "Tag": "com.oplus.configure.video.fovc",
+          "Key": "com.oplus.configure.video.fovc",
+          "SupportedValues": "[on,off]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.configure.video.stabilization",
+          "Key": "com.oplus.configure.video.stabilization",
+          "SupportedValues": "[video_stabilization]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.configure.video.fps",
+          "Key": "com.oplus.configure.video.fps",
+          "SupportedValues": "[video_24fps,video_30fps,video_60fps]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        }
+      ],
+      "rear_tele": [
+        {
+          "Tag": "com.oplus.configure.video.fovc",
+          "Key": "com.oplus.configure.video.fovc",
+          "SupportedValues": "[on,off]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.configure.video.stabilization",
+          "Key": "com.oplus.configure.video.stabilization",
+          "SupportedValues": "[video_stabilization]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.configure.video.fps",
+          "Key": "com.oplus.configure.video.fps",
+          "SupportedValues": "[video_24fps,video_30fps,video_60fps,video_120fps]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[2,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        }
+      ],
+      "rear_main": [
+        {
+          "Tag": "com.oplus.configure.video.dolby",
+          "Key": "com.oplus.configure.video.dolby",
+          "SupportedValues": "[on,off]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.configure.video.fovc",
+          "Key": "com.oplus.configure.video.fovc",
+          "SupportedValues": "[on,off]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.configure.video.stabilization",
+          "Key": "com.oplus.configure.video.stabilization",
+          "SupportedValues": "[video_stabilization]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.configure.video.fps",
+          "Key": "com.oplus.configure.video.fps",
+          "SupportedValues": "[video_24fps,video_30fps,video_60fps,video_120fps]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[2,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        },
+        {
+          "Tag": "com.oplus.preview.flash.mode",
+          "Key": "com.oplus.preview.flash.mode",
+          "SupportedValues": "[off,torch]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "string"
+        }
+      ],
+      "rear_wide": [
+        {
+          "Tag": "com.oplus.configure.video.fovc",
+          "Key": "com.oplus.configure.video.fovc",
+          "SupportedValues": "[on,off]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.configure.video.stabilization",
+          "Key": "com.oplus.configure.video.stabilization",
+          "SupportedValues": "[video_stabilization]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.configure.video.fps",
+          "Key": "com.oplus.configure.video.fps",
+          "SupportedValues": "[video_24fps,video_30fps,video_60fps]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[2,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        },
+        {
+          "Tag": "com.oplus.preview.flash.mode",
+          "Key": "com.oplus.preview.flash.mode",
+          "SupportedValues": "[off,torch]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "string"
+        }
+      ],
+      "rear_sat": [
+        {
+          "Tag": "com.oplus.configure.video.fovc",
+          "Key": "com.oplus.configure.video.fovc",
+          "SupportedValues": "[on,off]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.configure.video.stabilization",
+          "Key": "com.oplus.configure.video.stabilization",
+          "SupportedValues": "[video_stabilization]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.configure.video.fps",
+          "Key": "com.oplus.configure.video.fps",
+          "SupportedValues": "[video_24fps,video_30fps,video_60fps]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[2,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        },
+        {
+          "Tag": "com.oplus.preview.flash.mode",
+          "Key": "com.oplus.preview.flash.mode",
+          "SupportedValues": "[off,torch]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.sat.none.zoom.ratio",
+          "Key": "com.oplus.sat.none.zoom.ratio",
+          "SupportedValues": "[0.6f,1.0f,3.0f]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "float"
+        }
+      ]
+    },
+    "photo_mode": {
+      "rear_main": [
+        {
+          "Tag": "com.oplus.preview.capture.ai",
+          "Key": "com.oplus.preview.capture.ai",
+          "SupportedValues": "[on,off]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.motion.capture.enable",
+          "Key": "com.oplus.motion.capture.enable",
+          "SupportedValues": "[true,false]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "boolean"
+        },
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[1,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        },
+        {
+          "Tag": "com.oplus.preview.capture.hdrMode",
+          "Key": "com.oplus.preview.capture.hdrMode",
+          "SupportedValues": "[on,off,auto]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "string",
+          "Rules": [
+            {
+              "TriggerValue": "auto",
+              "Constraints": [
+                {
+                  "TargetFeature": "com.oplus.preview.flash.mode",
+                  "AllowedValues": "[on,torch]",
+                  "Extra": ""
+                }
+              ]
+            },
+            {
+              "TriggerValue": "on",
+              "Constraints": [
+                {
+                  "TargetFeature": "com.oplus.preview.flash.mode",
+                  "AllowedValues": "[on,auto,torch]",
+                  "Extra": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Tag": "com.oplus.preview.flash.mode",
+          "Key": "com.oplus.preview.flash.mode",
+          "SupportedValues": "[on,off,auto,torch]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "string",
+          "Rules": [
+            {
+              "TriggerValue": "auto",
+              "Constraints": [
+                {
+                  "TargetFeature": "com.oplus.preview.capture.hdrMode",
+                  "AllowedValues": "[on]",
+                  "Extra": ""
+                }
+              ]
+            },
+            {
+              "TriggerValue": "torch",
+              "Constraints": [
+                {
+                  "TargetFeature": "com.oplus.preview.capture.hdrMode",
+                  "AllowedValues": "[on,auto]",
+                  "Extra": ""
+                }
+              ]
+            },
+            {
+              "TriggerValue": "on",
+              "Constraints": [
+                {
+                  "TargetFeature": "com.oplus.preview.capture.hdrMode",
+                  "AllowedValues": "[on,auto]",
+                  "Extra": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "rear_wide": [
+        {
+          "Tag": "com.oplus.preview.capture.ai",
+          "Key": "com.oplus.preview.capture.ai",
+          "SupportedValues": "[on,off]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.motion.capture.enable",
+          "Key": "com.oplus.motion.capture.enable",
+          "SupportedValues": "[true,false]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "boolean"
+        },
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[1,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        },
+        {
+          "Tag": "com.oplus.preview.capture.hdrMode",
+          "Key": "com.oplus.preview.capture.hdrMode",
+          "SupportedValues": "[on,off,auto]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "string",
+          "Rules": [
+            {
+              "TriggerValue": "auto",
+              "Constraints": [
+                {
+                  "TargetFeature": "com.oplus.preview.flash.mode",
+                  "AllowedValues": "[on,torch]",
+                  "Extra": ""
+                }
+              ]
+            },
+            {
+              "TriggerValue": "on",
+              "Constraints": [
+                {
+                  "TargetFeature": "com.oplus.preview.flash.mode",
+                  "AllowedValues": "[on,auto,torch]",
+                  "Extra": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Tag": "com.oplus.preview.flash.mode",
+          "Key": "com.oplus.preview.flash.mode",
+          "SupportedValues": "[on,off,auto,torch]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "string",
+          "Rules": [
+            {
+              "TriggerValue": "auto",
+              "Constraints": [
+                {
+                  "TargetFeature": "com.oplus.preview.capture.hdrMode",
+                  "AllowedValues": "[on]",
+                  "Extra": ""
+                }
+              ]
+            },
+            {
+              "TriggerValue": "torch",
+              "Constraints": [
+                {
+                  "TargetFeature": "com.oplus.preview.capture.hdrMode",
+                  "AllowedValues": "[on,auto]",
+                  "Extra": ""
+                }
+              ]
+            },
+            {
+              "TriggerValue": "on",
+              "Constraints": [
+                {
+                  "TargetFeature": "com.oplus.preview.capture.hdrMode",
+                  "AllowedValues": "[on,auto]",
+                  "Extra": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "rear_tele": [
+        {
+          "Tag": "com.oplus.motion.capture.enable",
+          "Key": "com.oplus.motion.capture.enable",
+          "SupportedValues": "[true,false]",
+          "DefaultValue": "3",
+          "Extra": "",
+          "Type": "boolean"
+        }
+      ],
+      "rear_sat": [
+        {
+          "Tag": "com.oplus.preview.capture.ai",
+          "Key": "com.oplus.preview.capture.ai",
+          "SupportedValues": "[on,off]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "string"
+        },
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[1,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        },
+        {
+          "Tag": "com.oplus.preview.capture.hdrMode",
+          "Key": "com.oplus.preview.capture.hdrMode",
+          "SupportedValues": "[on,off,auto]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "string",
+          "Rules": [
+            {
+              "TriggerValue": "auto",
+              "Constraints": [
+                {
+                  "TargetFeature": "com.oplus.preview.flash.mode",
+                  "AllowedValues": "[on,torch]",
+                  "Extra": ""
+                }
+              ]
+            },
+            {
+              "TriggerValue": "on",
+              "Constraints": [
+                {
+                  "TargetFeature": "com.oplus.preview.flash.mode",
+                  "AllowedValues": "[on,auto,torch]",
+                  "Extra": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Tag": "com.oplus.preview.flash.mode",
+          "Key": "com.oplus.preview.flash.mode",
+          "SupportedValues": "[on,off,auto,torch]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "string",
+          "Rules": [
+            {
+              "TriggerValue": "auto",
+              "Constraints": [
+                {
+                  "TargetFeature": "com.oplus.preview.capture.hdrMode",
+                  "AllowedValues": "[on]",
+                  "Extra": ""
+                }
+              ]
+            },
+            {
+              "TriggerValue": "torch",
+              "Constraints": [
+                {
+                  "TargetFeature": "com.oplus.preview.capture.hdrMode",
+                  "AllowedValues": "[on,auto]",
+                  "Extra": ""
+                }
+              ]
+            },
+            {
+              "TriggerValue": "on",
+              "Constraints": [
+                {
+                  "TargetFeature": "com.oplus.preview.capture.hdrMode",
+                  "AllowedValues": "[on,auto]",
+                  "Extra": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Tag": "com.oplus.sat.none.zoom.ratio",
+          "Key": "com.oplus.sat.none.zoom.ratio",
+          "SupportedValues": "[0.6f,1.0f,2.0f]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "float"
+        }
+      ]
+    },
+    "night_mode": {
+      "rear_main": [
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[1,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        }
+      ],
+      "rear_sat": [
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[1,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        },
+        {
+          "Tag": "com.oplus.sat.none.zoom.ratio",
+          "Key": "com.oplus.sat.none.zoom.ratio",
+          "SupportedValues": "[0.6f,1.0f,3.0f]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "float"
+        }
+      ]
+    },
+    "professional_mode": {
+      "rear_tele": [
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[1,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        },
+        {
+          "Tag": "com.oplus.preview.flash.mode",
+          "Key": "com.oplus.preview.flash.mode",
+          "SupportedValues": "[on,off,auto,torch]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "string"
+        }
+      ],
+      "rear_main": [
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[1,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        },
+        {
+          "Tag": "com.oplus.preview.flash.mode",
+          "Key": "com.oplus.preview.flash.mode",
+          "SupportedValues": "[on,off,auto,torch]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "string"
+        }
+      ],
+      "rear_wide": [
+        {
+          "Tag": "com.oplus.preview.focus.mode",
+          "Key": "com.oplus.preview.focus.mode",
+          "SupportedValues": "[1,3,4]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "int"
+        },
+        {
+          "Tag": "com.oplus.preview.flash.mode",
+          "Key": "com.oplus.preview.flash.mode",
+          "SupportedValues": "[on,off,auto,torch]",
+          "DefaultValue": "1",
+          "Extra": "",
+          "Type": "string"
+        }
+      ]
+    }
+  }
+}

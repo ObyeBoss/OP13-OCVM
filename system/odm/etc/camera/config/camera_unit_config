@@ -48,6 +48,22 @@
       }
     },
 
+    "master_video_mode":{
+      "resolution":{
+        "8k":"80A9"
+      },
+
+      "fps":{
+        "video_24fps":"830b",
+        "video_60fps":"8021",
+        "video_120fps":"1"
+      },
+
+      "fovc":{
+        "on":"0300"
+      }
+    },
+
     "portrait_mode":{
       "bokeh_type":{
         "single_bokeh":"8026"
@@ -79,19 +95,9 @@
       }
     },
 
-    "master_video_mode":{
-      "resolution":{
-        "8k":"80A9"
-      },
-
-      "fps":{
-        "video_24fps":"830b",
-        "video_60fps":"8021",
-        "video_120fps":"1"
-      },
-
-      "fovc":{
-        "on":"0300"
+    "movie_mode":{
+      "stabilization":{
+        "video_stabilization":"80a4"
       }
     },
 
@@ -127,29 +133,36 @@
   },
 
   "usecase_info":{
-    "sat_photo_case":[{"capture_meta":"rear_sat"}, {"preview":"rear_sat"}, {"raw_output":"rear_sat"}, {"capture_yuv":"rear_main"}, {"capture_yuv":"rear_wide"}, {"capture_yuv":"rear_tele"}, {"preview_in_preview":"rear_sat"}, {"capture_raw10_dol":"rear_sat"}, {"capture_raw10_3dol":"rear_main"}, {"capture_raw10_fullsize":"rear_sat"}],
-    "sat_photo_full_size_case":[{"capture_meta":"rear_sat"}, {"preview":"rear_sat"}, {"raw_output":"rear_sat"}, {"capture_yuv":"rear_main"}, {"capture_yuv":"rear_wide"}, {"capture_yuv":"rear_tele"}, {"preview_in_preview":"rear_sat"}, {"capture_raw10_dol":"rear_sat"}, {"capture_raw10_3dol":"rear_main"}, {"capture_raw10_fullsize":"rear_sat"}],
-    "sat_photo_debug_3a_sync_case":[{"capture_meta":"rear_sat"}, {"preview":"rear_sat"}, {"raw_output":"rear_sat"}, {"capture_yuv":"rear_main"}, {"capture_yuv":"rear_wide"}, {"capture_yuv":"rear_tele"}, {"preview_in_preview":"rear_sat"}, {"capture_raw10_dol":"rear_sat"}, {"capture_raw10_3dol":"rear_main"}, {"raw16_debug_3a_sync":"rear_main"}],
-    "sat_night_case":[{"preview":"rear_sat"}, {"raw16_output":"rear_sat"}, {"raw_output":"rear_sat"}, {"capture_yuv":"rear_main"}, {"capture_yuv":"rear_wide"}, {"capture_yuv":"rear_tele"}, {"capture_raw_dol":"rear_sat"}, {"capture_raw10_3dol":"rear_main"}, {"preview_in_preview":"rear_sat"}],
+    "sat_photo_case":[{"capture_meta":"rear_sat"}, {"preview":"rear_sat"}, {"raw16_output":"rear_sat"}, {"raw_output":"rear_sat"}, {"capture_yuv":"rear_main"}, {"capture_yuv":"rear_wide"}, {"capture_yuv":"rear_tele"}, {"capture_yuv":"rear_ultra_tele"}, {"preview_in_preview":"rear_sat"}, {"capture_raw10_dol":"rear_sat"}, {"capture_raw10_3dol":"rear_main"}, {"capture_raw10_fullsize":"rear_sat"}],
+    "sat_photo_full_size_case":[{"capture_meta":"rear_sat"}, {"preview":"rear_sat"}, {"raw16_output":"rear_sat"}, {"raw_output":"rear_sat"}, {"capture_yuv":"rear_main"}, {"capture_yuv":"rear_wide"}, {"capture_yuv":"rear_tele"}, {"capture_yuv":"rear_ultra_tele"}, {"preview_in_preview":"rear_sat"}, {"capture_raw10_dol":"rear_sat"}, {"capture_raw10_3dol":"rear_main"}, {"capture_raw10_fullsize":"rear_sat"}],
+    "sat_photo_debug_3a_sync_case":[{"capture_meta":"rear_sat"}, {"preview":"rear_sat"}, {"raw16_output":"rear_sat"}, {"raw_output":"rear_sat"}, {"capture_yuv":"rear_main"}, {"capture_yuv":"rear_wide"}, {"capture_yuv":"rear_tele"}, {"capture_yuv":"rear_ultra_tele"}, {"preview_in_preview":"rear_sat"}, {"capture_raw10_dol":"rear_sat"}, {"capture_raw10_3dol":"rear_main"}, {"raw16_debug_3a_sync":"rear_main"}],
+    "sat_night_case":[{"preview":"rear_sat"}, {"raw16_output":"rear_sat"}, {"raw_output":"rear_sat"}, {"capture_yuv":"rear_main"}, {"capture_yuv":"rear_wide"}, {"capture_yuv":"rear_tele"}, {"capture_yuv":"rear_ultra_tele"}, {"capture_raw10_dol":"rear_sat"}, {"capture_raw10_3dol":"rear_main"}, {"preview_in_preview":"rear_sat"}],
+    "under_water_picture_case": [{"capture_meta":"var_camera"}, {"preview":"var_camera"}, {"capture":"var_camera"}, {"capture_raw":"var_camera"}, {"raw_output":"var_camera"}, {"capture_raw10_dol":"var_camera"}],
+    "under_water_video_case": [{"preview": "var_camera"}, {"video_recorder":"var_camera"}],
     "rear_dual_sat_night_case":[{"preview":"rear_dual_sat"}, {"raw16_output":"rear_dual_sat"}, {"raw_output":"rear_dual_sat"}, {"capture_yuv":"rear_main"}, {"capture_yuv":"rear_wide"}, {"capture_raw10_3dol":"rear_main"}],
     "rear_dual_sat_hdr_case":[{"preview":"rear_dual_sat"}, {"raw16_output":"rear_dual_sat"}, {"raw_output":"rear_dual_sat"}, {"capture_yuv":"rear_main"}, {"capture_yuv":"rear_wide"}, {"capture_raw10_3dol":"rear_main"}],
     "none_sat_night_case":[{"preview":"rear_main"}, {"raw16_output":"rear_main"}, {"raw_output":"rear_main"}, {"capture":"rear_main"}],
-    "portrait_bokeh_case":[{"capture_meta":"rear_main"}, {"preview":"rear_main"}, {"preview":"rear_wide"}, {"raw_output":"rear_main"}, {"raw_output":"rear_wide"}, {"capture_raw10_dol":"rear_main"}, {"capture_raw10_3dol":"rear_main"}],
-    "portrait_bokeh_fallback_case":[{"capture_meta":"rear_sat"}, {"preview":"rear_main"}, {"preview":"rear_wide"}, {"preview":"rear_ultra_wide"}, {"raw_output":"rear_main"}, {"raw_output":"rear_wide"}, {"raw_output":"rear_ultra_wide"}, {"capture_raw10_dol":"rear_main"}],
+    "portrait_bokeh_case":[{"capture_meta":"rear_main"}, {"preview":"rear_main"}, {"preview":"rear_wide"}, {"raw16_output":"rear_main"}, {"raw_output":"rear_main"}, {"raw_output":"rear_wide"}, {"capture_raw10_dol":"rear_main"}, {"capture_raw10_3dol":"rear_main"}],
+    "portrait_bokeh_fallback_case":[{"capture_meta":"rear_sat"}, {"preview":"rear_main"}, {"preview":"rear_wide"}, {"preview":"rear_ultra_wide"}, {"preview":"rear_wide_master"}, {"raw_output":"rear_main"}, {"raw_output":"rear_wide"}, {"raw_output":"rear_ultra_wide"}, {"capture_raw10_dol":"rear_main"}, {"capture_raw10_3dol":"rear_main"}],
     "single_portrait_case":[{"preview":"var_camera"}, {"capture":"var_camera"}],
-    "portrait_single_frame_bokeh_case":[{"preview":"rear_main"}, {"preview":"rear_wide"}, {"raw_output":"rear_main"}, {"raw_output":"rear_wide"}, {"capture_yuv":"rear_main"}, {"capture_yuv":"rear_wide"}, {"capture_raw_dol":"rear_main"}],
-    "front_single_mfnr_portrait_case":[{"capture_meta":"rear_main"}, {"preview":"var_camera"}, {"raw_output":"var_camera"}, {"capture_yuv":"var_camera"}, {"capture_yuv_mfnr":"var_camera"}],
+    "portrait_single_frame_bokeh_case":[{"preview":"rear_main"}, {"preview":"rear_wide"}, {"raw16_output":"rear_main"}, {"raw16_output":"rear_wide"}, {"raw_output":"rear_main"}, {"raw_output":"rear_wide"}, {"capture_yuv":"rear_main"}, {"capture_yuv":"rear_wide"}, {"capture_raw_dol":"rear_main"}, {"capture_raw10_3dol":"rear_main"}],
+    "front_single_mfnr_portrait_case":[{"capture_meta":"rear_main"}, {"preview":"var_camera"}, {"raw16_output":"var_camera"}, {"raw_output":"var_camera"}, {"capture_yuv":"var_camera"}, {"capture_yuv_mfnr":"var_camera"}],
     "single_photo_case":[{"preview":"var_camera"}, {"capture":"var_camera"}],
     "mfnr_photo_case":[{"preview":"var_camera"}, {"raw16_output":"var_camera"}, {"raw_output":"var_camera"}, {"capture":"var_camera"}, {"capture_yuv_mfnr":"var_camera"}],
     "front_single_photo_case":[{"preview":"var_camera"}, {"capture":"var_camera"}],
     "front_single_mfnr_photo_case":[{"preview":"var_camera"}, {"capture_yuv":"var_camera"}, {"capture_yuv_mfnr":"var_camera"}],
     "recorder_video_case":[{"preview":"var_camera"}, {"video_recorder":"var_camera"}],
+    "preset_recorder_video_case":[{"preview":"var_camera"}, {"video_recorder":"var_camera"}, {"preview_in_preview":"var_camera"}, {"preview_frame":"var_camera"}],
     "video_recorder_snapshot_case":[{"preview":"var_camera"}, {"capture":"var_camera"}, {"video_recorder":"var_camera"}],
+    "preset_video_recorder_snapshot_case":[{"preview":"var_camera"}, {"capture":"var_camera"}, {"video_recorder":"var_camera"}, {"preview_in_preview":"var_camera"}, {"preview_frame":"var_camera"}],
     "video_frame_snapshot_case":[{"preview":"var_camera"}, {"capture":"var_camera"}, {"video":"var_camera"}],
+    "preset_video_frame_snapshot_case":[{"preview":"var_camera"}, {"capture":"var_camera"}, {"video":"var_camera"}, {"preview_in_preview":"var_camera"}, {"preview_frame":"var_camera"}],
     "eis_pro_case":[{"preview":"var_camera"}, {"video_recorder":"var_camera"}],
     "video_watermark_case":[{"preview":"var_camera"}, {"video":"var_camera"}],
+    "preset_video_watermark_case":[{"preview":"var_camera"}, {"video":"var_camera"}, {"preview_in_preview":"var_camera"}, {"preview_frame":"var_camera"}],
     "hyper_lapse_case":[{"preview":"var_camera"}, {"video":"var_camera"}],
     "codec_video_case":[{"preview":"var_camera"}, {"capture":"var_camera"}],
+    "preset_codec_video_case": [{"preview": "var_camera"}, {"capture": "var_camera"}, {"preview_in_preview":"var_camera"}, {"preview_frame":"var_camera"}],
     "preview_frame_case":[{"preview":"var_camera"}, {"preview_frame":"var_camera"}, {"capture":"var_camera"}],
     "multi_case_main_wide":[{"preview":"rear_main"}, {"preview":"rear_wide"}],
     "multi_case_main_tele":[{"preview":"rear_main"}, {"preview":"rear_tele"}],
@@ -157,23 +170,17 @@
     "simple_preview_case":[{"preview":"var_camera"}],
     "simple_photo_case":[{"preview":"var_camera"}, {"capture":"var_camera"}],
     "motion_capture_case":[{"preview":"var_camera"}, {"capture":"var_camera"}, {"capture_raw":"var_camera"}, {"raw_output":"var_camera"}, {"capture_raw10_dol":"var_camera"}],
-    "macro_capture_case":[{"preview":"var_camera"}, {"capture":"var_camera"}, {"capture_raw":"var_camera"}, {"raw_output":"var_camera"}, {"capture_raw10_dol":"var_camera"}, {"capture_raw10_3dol":"var_camera"}],
-    "professional_case":[{"preview":"var_camera"},{"preview_in_preview":"rear_sat"}, {"raw16_output":"rear_sat"}, {"raw_output":"rear_sat"}, {"capture_yuv":"rear_main"}, {"capture_yuv":"rear_wide"}, {"capture_yuv":"rear_tele"}, {"capture_yuv":"rear_ultra_tele"}, {"capture_raw_dol":"rear_sat"}, {"capture_raw10_3dol":"rear_main"}],
-    "professional_hqraw_case":[{"preview":"rear_sat"}, {"raw16_output":"rear_main"}, {"raw16_output":"rear_wide"}, {"raw16_output":"rear_tele"}, {"raw16_output":"rear_ultra_tele"}, {"capture_raw_mfnr":"rear_sat"}, {"capture_raw10_3dol":"rear_main"}],
-    "xpan_case":[{"preview":"var_camera"}, {"capture_raw":"var_camera"}, {"raw_output":"var_camera"}, {"capture_raw_dol":"var_camera"}, {"capture_raw10_3dol":"var_camera"}],
+    "macro_capture_case":[{"preview":"var_camera"}, {"capture":"var_camera"}, {"capture_raw":"var_camera"}, {"raw_output":"var_camera"}, {"capture_raw10_dol":"var_camera"}],
+    "professional_case":[{"capture_meta":"var_camera"}, {"preview":"var_camera"}, {"raw_output":"rear_sat"}, {"capture_yuv":"rear_main"}, {"capture_yuv":"rear_wide"}, {"capture_yuv":"rear_tele"}, {"capture_yuv":"rear_ultra_tele"}, {"raw16_output":"rear_sat"}, {"preview_in_preview":"rear_sat"}],
+    "professional_hqraw_case":[{"capture_meta":"var_camera"}, {"preview":"rear_sat"}, {"capture_raw10_fullsize":"rear_main"}, {"capture_raw10_fullsize":"rear_wide"}, {"capture_raw10_fullsize":"rear_tele"}, {"capture_raw10_fullsize":"rear_ultra_tele"}, {"capture_raw_mfnr":"rear_sat"}, {"preview_in_preview":"rear_sat"}],
+    "xpan_case":[{"preview":"var_camera"}, {"capture_raw10_fullsize":"var_camera"}, {"raw_output":"var_camera"}],
     "front_night_case":[{"preview":"front_main"}, {"raw16_output":"front_main"}, {"raw_output":"front_main"}, {"capture":"front_main"}],
     "front_mfnr_night_case":[{"capture_meta":"front_main"}, {"preview":"front_main"}, {"raw16_output":"front_main"}, {"raw_output":"front_main"}, {"capture_yuv":"front_main"}, {"capture_yuv_mfnr":"front_main"}],
     "panorama_case":[{"preview":"var_camera"}, {"preview_frame":"var_camera"}],
     "microscope_capture_case":[{"preview":"var_camera"}, {"capture":"var_camera"}],
     "id_photo_case":[{"preview": "rear_main"}, {"capture_raw":"var_camera"}, {"raw_output":"var_camera"}, {"capture_yuv": "var_camera"}],
     "long_exposure_case":[{"preview":"var_camera"}, {"raw16_output":"var_camera"}, {"capture":"var_camera"}],
-    "preset_recorder_video_case":[{"preview":"var_camera"}, {"video_recorder":"var_camera"}, {"preview_in_preview":"var_camera"}, {"preview_frame":"var_camera"}],
-    "preset_video_recorder_snapshot_case":[{"preview":"var_camera"}, {"capture":"var_camera"}, {"video_recorder":"var_camera"}, {"preview_in_preview":"var_camera"}, {"preview_frame":"var_camera"}],
-    "preset_video_frame_snapshot_case":[{"preview":"var_camera"}, {"capture":"var_camera"}, {"video":"var_camera"}, {"preview_in_preview":"var_camera"}, {"preview_frame":"var_camera"}],
-    "preset_video_watermark_case":[{"preview":"var_camera"}, {"video":"var_camera"}, {"preview_in_preview":"var_camera"}, {"preview_frame":"var_camera"}],
-    "preset_codec_video_case":[{"preview":"var_camera"}, {"capture":"var_camera"}, {"preview_in_preview":"var_camera"}, {"preview_frame":"var_camera"}],
-    "ai_high_pixel_case":[{"preview":"var_camera"}, {"raw16_output":"var_camera"}, {"raw_output":"var_camera"}, {"capture":"var_camera"}, {"capture_raw_mfnr":"var_camera"}, {"capture_raw10_3dol":"var_camera"}],
-    "portrait_bokeh_3dol_case":[{"capture_meta":"rear_main"}, {"preview":"rear_main"}, {"preview":"rear_wide"}, {"raw_output":"rear_main"}, {"raw_output":"rear_wide"}, {"capture_raw10_dol":"rear_main"}, {"capture_raw10_3dol":"rear_main"}]
+    "ai_high_pixel_case":[{"preview":"var_camera"}, {"capture_raw10_fullsize":"var_camera"}, {"raw_output":"var_camera"}]
   },
 
   "dng_description":{

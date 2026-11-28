@@ -332,21 +332,21 @@
   "Key": "HQRAW_ISO_DELAY_SWITCH",
   "Type": "Int32",
   "Count": "2",
-  "Value": "4950, 5050"
+  "Value": "1550, 1650"
 },
 
 {
   "Key": "HQRAW_NIGHT_LUX_DELAY_SWITCH",
   "Type": "Int32",
   "Count": "2",
-  "Value": "350, 360"
+  "Value": "345, 355"
 },
 
 {
   "Key": "HQRAW_DRCGAIN_TRRIGGER",
   "Type": "Float",
   "Count": "1",
-  "Value": "4.5",
+  "Value": "2.0",
   "Comment": "drcgain trrigger for hqraw"
 },
 
@@ -2915,7 +2915,7 @@
   "Key": "AIS_PARAMETERS",
   "Type": "Float",
   "Count": "16",
-  "Value": "6 /* DCT + AINR frameNum when dark */, 5 /* DCT + AINR frameNum when light */, 6 /* DCT frameNum */,
+  "Value": "9 /* DCT + AINR frameNum when dark */, 8 /* DCT + AINR frameNum when light */, 9 /* DCT frameNum */,
             0 /* ICE1.0 support */, 0 /* ICE2.0 DCT + AINR support */, 0 /* ICE2.0 DCT support */,
             0.3 /* runtime memory threshold */,
             0 /* drc gain threshold */,
@@ -3104,7 +3104,7 @@
   "Key": "HYBRID_RAW_BASE_RATIO",
   "Type": "Float",
   "Count": "2",
-  "Value": "6.0,12.0",
+  "Value": "3.0,6.0",
   "Comment": "binning ratio and izoom ratio"
 },
 
@@ -3112,7 +3112,7 @@
   "Key": "HR_SUPPROT_CAMERA_MODE",
   "Type": "Int32",
   "Count": "1",
-  "Value": "8",
+  "Value": "4",
   "Comment": "1:main 2:ultrawide 4:tele1 8:tele2"
 },
 
@@ -3130,6 +3130,14 @@
   "Count": "1",
   "Value": "5",
   "Comment": "1:21131 2:22111 3:22113 5:23821(op13) 6:23105(fx8p) 11:24019?"
+},
+
+{
+  "Key": "PORTRAIT_OPLUS_BOKEH_HR_ENABLE",
+  "Type": "Int32",
+  "Count": "1",
+  "Value": "0",
+  "Comment": "0: not support portrait oplus bokeh+hr, 1: support portrait oplus bokeh+hr"
 },
 
 {
@@ -3369,6 +3377,14 @@
   "Type": "Int32",
   "Count": "2",
   "Value": "4096, 3072"
+},
+
+{
+  "Key": "SN_SHADING_TABLE_FIX_NUM_PARAM",
+  "Type": "Int32",
+  "Count": "3",
+  "Value": "1, -1, -1",
+  "Comment": "enable, ev0FixNum, evMinusFixNum"
 },
 
 {

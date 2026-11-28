@@ -449,8 +449,8 @@
   "Count": "4",
   "Value": "0       /* blurless+hdr support */,
             400     /* blurless+hdr iso trigger */,
-            4       /* hdr frame number */,
-            6       /* blurless+hdr frame number */",
+            8       /* hdr frame number */,
+            10      /* blurless+hdr frame number */",
   "Comment": "blurless+hdr support; blurless+hdr iso trigger; hdr frame number; blurless+hdr frame number"
 },
 
@@ -3133,7 +3133,7 @@
   "Key": "AIS_PARAMETERS",
   "Type": "Float",
   "Count": "16",
-  "Value": "6 /* DCT + AINR frameNum when dark */, 5 /* DCT + AINR frameNum when light */, 6 /* DCT frameNum */,
+  "Value": "9 /* DCT + AINR frameNum when dark */, 8 /* DCT + AINR frameNum when light */, 9 /* DCT frameNum */,
             0 /* ICE1.0 support */, 0 /* ICE2.0 DCT + AINR support */, 0 /* ICE2.0 DCT support */,
             0.3 /* runtime memory threshold */,
             0 /* drc gain threshold */,
@@ -3581,7 +3581,7 @@
   "Key": "SN_SHADING_TABLE_FIX_NUM_PARAM",
   "Type": "Int32",
   "Count": "3",
-  "Value": "1, 5, 5",
+  "Value": "1, -1, -1",
   "Comment": "enable, ev0FixNum, evMinusFixNum"
 },
 

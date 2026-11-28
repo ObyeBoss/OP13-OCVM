@@ -3246,9 +3246,9 @@
                                         0,
                                         0,
                                         0,
+                                        0,
                                         "{oriEVminus:[-100, 100]}",
-                                        "{oriEVminus:[-100, 100]} / 2",
-                                        0
+                                        "{oriEVminus:[-100, 100]} / 2"
                                     ],
                                     "isHdrFusion": 1,
                                     "isShowHDRIcon": 1,
@@ -3317,9 +3317,9 @@
                                         0,
                                         0,
                                         0,
+                                        0,
                                         "{oriEVminus:[-100, 100]}",
-                                        "{oriEVminus:[-100, 100]} / 2",
-                                        0
+                                        "{oriEVminus:[-100, 100]} / 2"
                                     ],
                                     "isHdrFusion": 1,
                                     "isShowHDRIcon": 1,
@@ -3386,8 +3386,8 @@
                                         0,
                                         0,
                                         0,
-                                        "{oriEVminus:[-100, 100]}",
-                                        0
+                                        0,
+                                        "{oriEVminus:[-100, 100]}"
                                     ],
                                     "isHdrFusion": 1,
                                     "isShowHDRIcon": 1,
@@ -3456,8 +3456,8 @@
                                         0,
                                         0,
                                         0,
-                                        "{oriEVminus:[-100, 100]}",
-                                        0
+                                        0,
+                                        "{oriEVminus:[-100, 100]}"
                                     ],
                                     "isHdrFusion": 1,
                                     "isShowHDRIcon": 1,
@@ -3981,8 +3981,8 @@
                             "multiFrameCnt": 10,
                             "captureEVList": [
                                 0,
+                                -21,
                                 -42,
-                                -16,
                                 0,
                                 0,
                                 0,
@@ -4037,8 +4037,8 @@
                                 "planResult": {
                                     "captureEVList": [
                                         0,
+                                        -21,
                                         -42,
-                                        -19,
                                         0,
                                         0,
                                         0,
@@ -4114,8 +4114,8 @@
                                 "planResult": {
                                     "captureEVList": [
                                         0,
+                                        -21,
                                         -42,
-                                        -19,
                                         0,
                                         0,
                                         0,
@@ -5313,8 +5313,8 @@
                             "multiFrameCnt": 9,
                             "captureEVList": [
                                 0,
+                                -21,
                                 -42,
-                                -19,
                                 0,
                                 0,
                                 0,
@@ -5344,8 +5344,8 @@
                                 "planResult": {
                                     "captureEVList": [
                                         0,
+                                        -21,
                                         -42,
-                                        -19,
                                         0,
                                         0,
                                         0,
@@ -5365,8 +5365,8 @@
                                 "planResult": {
                                     "captureEVList": [
                                         0,
+                                        -21,
                                         -42,
-                                        -19,
                                         0,
                                         0,
                                         0,
@@ -5646,8 +5646,8 @@
                                 "planResult": {
                                     "captureEVList": [
                                         0,
+                                        -21,
                                         -42,
-                                        -19,
                                         0,
                                         0,
                                         0,
@@ -5693,8 +5693,8 @@
                                 "planResult": {
                                     "captureEVList": [
                                         0,
+                                        -21,
                                         -42,
-                                        -19,
                                         0,
                                         0,
                                         0,
@@ -6143,8 +6143,8 @@
                             "turboFusionNightTotalExpTime": "nightModeTotalExpTime",
                             "captureEVList": [
                                 0,
+                                -21,
                                 -42,
-                                -19,
                                 0,
                                 0,
                                 0,
@@ -6241,8 +6241,8 @@
                         "defaultResult": {
                             "captureEVList": [
                                 0,
+                                -12,
                                 -42,
-                                -19,
                                 0,
                                 0,
                                 0,
@@ -6263,8 +6263,8 @@
                                 "planResult": {
                                     "captureEVList": [
                                         0,
+                                        -21,
                                         -42,
-                                        -19,
                                         0,
                                         0,
                                         0,

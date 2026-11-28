@@ -1,5 +1,5 @@
 {
-  "project_id": "23821",
+  "project_id": null,
   "camera_modes": {
     "common": {
       "common": [
@@ -1618,6 +1618,14 @@
           "value_type": "string"
         },
         {
+          "feature_name": "com.oplus.camera.feature.ten_bit",
+          "key": "com.oplus.camera.feature.ten_bit",
+          "supported_values": "",
+          "default_value": "",
+          "scopes": "main_menu",
+          "value_type": "string"
+        },
+        {
           "feature_name": "com.oplus.preview.capture.hdrMode",
           "key": "pref_camera_hdr_mode_key",
           "supported_values": "[off,on,auto]",
@@ -1719,6 +1727,14 @@
               ]
             }
           ]
+        },
+        {
+          "feature_name": "com.oplus.camera.feature.ten_bit",
+          "key": "com.oplus.camera.feature.ten_bit",
+          "supported_values": "",
+          "default_value": "",
+          "scopes": "main_menu",
+          "value_type": "string"
         },
         {
           "feature_name": "com.oplus.preview.capture.hdrMode",
@@ -7536,6 +7552,14 @@
               ]
             }
           ]
+        },
+        {
+          "feature_name": "com.oplus.camera.feature.ten_bit",
+          "key": "com.oplus.camera.feature.ten_bit",
+          "supported_values": "",
+          "default_value": "",
+          "scopes": "main_menu",
+          "value_type": "string"
         }
       ],
       "rear_sat": [
@@ -7761,6 +7785,14 @@
         }
       ],
       "rear_main": [
+        {
+          "feature_name": "com.oplus.camera.feature.ten_bit",
+          "key": "com.oplus.camera.feature.ten_bit",
+          "supported_values": "",
+          "default_value": "",
+          "scopes": "main_menu",
+          "value_type": "string"
+        },
         {
           "feature_name": "com.oplus.camera.feature.google_lens",
           "key": "key_show_googlelens_icon",
@@ -9061,6 +9093,14 @@
           ]
         },
         {
+          "feature_name": "com.oplus.camera.feature.ten_bit",
+          "key": "com.oplus.camera.feature.ten_bit",
+          "supported_values": "",
+          "default_value": "",
+          "scopes": "main_menu",
+          "value_type": "string"
+        },
+        {
           "feature_name": "com.oplus.camera.feature.remosaic",
           "key": "com.oplus.camera.feature.remosaic",
           "supported_values": "",
@@ -9888,6 +9928,14 @@
           ]
         },
         {
+          "feature_name": "com.oplus.camera.feature.ten_bit",
+          "key": "com.oplus.camera.feature.ten_bit",
+          "supported_values": "",
+          "default_value": "",
+          "scopes": "main_menu",
+          "value_type": "string"
+        },
+        {
           "feature_name": "com.oplus.camera.feature.remosaic",
           "key": "com.oplus.camera.feature.remosaic",
           "supported_values": "",
@@ -10623,6 +10671,14 @@
               ]
             }
           ]
+        },
+        {
+          "feature_name": "com.oplus.camera.feature.ten_bit",
+          "key": "com.oplus.camera.feature.ten_bit",
+          "supported_values": "",
+          "default_value": "",
+          "scopes": "main_menu",
+          "value_type": "string"
         },
         {
           "feature_name": "com.oplus.camera.feature.ai_scene",
@@ -11488,6 +11544,14 @@
           ]
         },
         {
+          "feature_name": "com.oplus.camera.feature.ten_bit",
+          "key": "com.oplus.camera.feature.ten_bit",
+          "supported_values": "",
+          "default_value": "",
+          "scopes": "main_menu",
+          "value_type": "string"
+        },
+        {
           "feature_name": "com.oplus.camera.feature.remosaic",
           "key": "com.oplus.camera.feature.remosaic",
           "supported_values": "",
@@ -12057,6 +12121,14 @@
               ]
             }
           ]
+        },
+        {
+          "feature_name": "com.oplus.camera.feature.ten_bit",
+          "key": "com.oplus.camera.feature.ten_bit",
+          "supported_values": "",
+          "default_value": "",
+          "scopes": "main_menu",
+          "value_type": "string"
         },
         {
           "feature_name": "com.oplus.camera.feature.remosaic",
@@ -12832,6 +12904,14 @@
               ]
             }
           ]
+        },
+        {
+          "feature_name": "com.oplus.camera.feature.ten_bit",
+          "key": "com.oplus.camera.feature.ten_bit",
+          "supported_values": "",
+          "default_value": "",
+          "scopes": "main_menu",
+          "value_type": "string"
         },
         {
           "feature_name": "com.oplus.camera.feature.temperature_notification",
@@ -15901,6 +15981,14 @@
     "xpan_mode": {
       "common": [
         {
+          "feature_name": "com.oplus.camera.feature.ten_bit",
+          "key": "com.oplus.camera.feature.ten_bit",
+          "supported_values": "",
+          "default_value": "",
+          "scopes": "main_menu",
+          "value_type": "string"
+        },
+        {
           "feature_name": "com.oplus.camera.feature.focus_exposure",
           "key": "com.oplus.camera.feature.focus_exposure",
           "supported_values": "",
@@ -18564,60 +18652,8 @@
           "value_type": "string"
         },
         {
-          "feature_name": [
-            {
-              "field": 14,
-              "wire": "varint",
-              "value": 114
-            },
-            {
-              "field": 12,
-              "wire": "32bit",
-              "value": "665f7469"
-            },
-            {
-              "field": 13,
-              "wire": "32bit",
-              "value": "655f6c61"
-            },
-            {
-              "field": 14,
-              "wire": "varint",
-              "value": 115
-            },
-            {
-              "field": 12,
-              "wire": "32bit",
-              "value": "5f6b6579"
-            }
-          ],
-          "key": [
-            {
-              "field": 14,
-              "wire": "varint",
-              "value": 114
-            },
-            {
-              "field": 12,
-              "wire": "32bit",
-              "value": "665f7469"
-            },
-            {
-              "field": 13,
-              "wire": "32bit",
-              "value": "655f6c61"
-            },
-            {
-              "field": 14,
-              "wire": "varint",
-              "value": 115
-            },
-            {
-              "field": 12,
-              "wire": "32bit",
-              "value": "5f6b6579"
-            }
-          ],
+          "feature_name": "pref_time_lapse_key",
+          "key": "pref_time_lapse_key",
           "supported_values": "",
           "default_value": "",
           "scopes": "",
