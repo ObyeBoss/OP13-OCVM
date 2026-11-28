@@ -24,8 +24,8 @@
 ### System Requirements
 * **Device**: OnePlus 13 (OP13)
 * **Supported ROMs**: 
-  * ColorOS 17
-  * Target tested firmware: `17.0.0.102`
+  * ColorOS 17 | Target tested firmware: `17.0.0.102`
+    > OOS/COS 16 users can still run module - you need to either remove /vendor folder from the installed module at *data/adb/modules/xy1_um8s_op13_ocvm*, or replace the */vendor/lib64/hw* blobs from previously working OCVM build (v85.13). Note that last supported OOS16 was 16.0.1.201.
 * **Supported Root Managers**:
   * [Magisk](https://github.com/topjohnwu/Magisk) (v27.0+)
   * [KernelSU](https://github.com/tiann/KernelSU)
