@@ -1,6 +1,6 @@
 <div align="center">
 
-![OCVM Banner](https://i.imgur.com/VoojOSI.png)
+![OCVM Banner](https://i.imgur.com/tUaCZAh.jpeg)
 
 # OCVM | OnePlus 13 Camera Mod
 ### *Camera processing overhaul mod for OnePlus 13*
@@ -85,7 +85,7 @@
 ## 📦 Requirements & Installation
 
 ### System Requirements
-* **Device**: OnePlus 13 (tested on `CPH2653`)
+* **Device**: OnePlus 13 (`GLO CPH2653` tested)
 * **Supported ROMs**: 
   * ColorOS 17 | Target tested firmware: `17.0.0.102`
     > OOS/COS 16 users can still run module - you need to either remove /vendor folder from the installed module at *data/adb/modules/xy1_um8s_op13_ocvm*, or replace the */vendor/lib64/hw* blobs from previously working OCVM build (v85.13). **Note that last supported OOS16 was 16.0.1.201**.
